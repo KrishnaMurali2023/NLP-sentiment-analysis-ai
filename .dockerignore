@@ -1,0 +1,7 @@
+venv
+__pycache__
+*.pyc
+*.pkl
+sentiment_logs.db
+.git
+.gitignore

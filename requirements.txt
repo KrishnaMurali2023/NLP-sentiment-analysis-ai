@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+pandas
+numpy
+joblib
+transformers
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
